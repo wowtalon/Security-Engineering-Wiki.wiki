@@ -76,3 +76,8 @@ Events forwarded by other computers
 
 Logs of the individual applications and Hardware Events. Logs from PowerShell and other command lines will also be stored here.
 
+### Reference
+
+[Event to monitor](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)
+
+
